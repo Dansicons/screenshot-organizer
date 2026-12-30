@@ -1,0 +1,8 @@
+# Never commit screenshots or the lists of their names
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.csv
+__pycache__/
